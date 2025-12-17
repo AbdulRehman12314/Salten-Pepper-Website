@@ -1,0 +1,305 @@
+/* ---------------- GLOBAL ---------------- */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap");
+
+@font-face {
+  font-family: apercu;
+  src: url("./Apercu Regular.ttf");
+}
+
+@font-face {
+  font-family: Futurak;
+  src: url("./futurak.ttf");
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#000;
+  font-family:apercu, sans-serif;
+  color:white;
+}
+
+/* ---------------- NAVBAR (THEME APPLIED) ---------------- */
+
+.nav-bar {
+  width: 100%;
+  height: 13vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.nav-bar > .nav-elements {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1px;
+  justify-content: center;
+}
+
+.nav-icon {
+  height: 90%;
+  margin-left: 3%;
+}
+
+.nav-logo-img {
+  position: absolute;
+  right: 80%;
+}
+
+.nav-class-anchors {
+  margin-left: 15%;
+  list-style: none;
+  color: #fff;
+  display: flex;
+  gap: 38px;
+  align-items: center;
+}
+
+.nav-class-anchors li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  font-family: apercu;
+}
+
+.nav-aside-rounds,
+.nav-aside-rounds-2 {
+  padding: 1.2%;
+  border-radius: 30px;
+  margin-left: 1%;
+}
+
+.nav-aside-rounds {
+  border: 1px solid white;
+}
+
+.nav-aside-rounds-2 {
+  background: #ed1c24;
+  border-radius: 35px;
+}
+
+.nav-aside-rounds a,
+.nav-aside-rounds-2 a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  font-family: apercu;
+}
+
+/* ---------------- "COMING SOON" BOX ---------------- */
+
+main{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:70vh;
+}
+
+.coming-soon-box{
+  background:rgba(255,255,255,0.08);
+  padding:60px;
+  border-radius:8px;
+  text-align:center;
+  border:1px solid rgba(255,255,255,0.15);
+}
+
+.coming-soon-box h1{
+  color:white;
+  font-size:40px;
+  margin-bottom:20px;
+  font-family: "Times New Roman";
+}
+
+.coming-soon-box p{
+  color:rgba(255,255,255,0.7);
+  font-size:18px;
+  font-family:apercu;
+}
+
+/* ---------------- FOOTER (THEME APPLIED) ---------------- */
+
+
+#sec-7 {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.08);
+  width: fit-content;
+  height: fit-content;
+}
+.foot-bg-logo {
+  position: absolute;
+  left: 3%;
+  top: 16%;
+  width: fit-content;
+  height: fit-content;
+}
+.footer-elements {
+  width: 100%;
+  height: fit-content;
+  margin-top: 4%;
+  padding-top: 4%;
+  padding-left: 10%;
+  padding-right: 11%;
+  display: flex;
+  justify-content: center;
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.foot-sections {
+  display: flex;
+  width: 80%;
+  gap: 5px;
+  padding-bottom: 2%;
+}
+.foot-sec1 {
+  width: 60%;
+  padding: 1%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: rgba(255, 255, 255, 0.7);
+}
+.foot-sec1 > .foot-snp-logo {
+  width: fit-content;
+  height: fit-content;
+  margin-top: 3%;
+}
+
+.foot-snp-logo > a {
+  width: fit-content;
+  height: fit-content;
+}
+
+.foot-snp-logo > a > img {
+  position: absolute;
+  bottom: 42px;
+  left: 30px;
+}
+.foot-sec1 > p {
+  font-family: apercu, "Times New Roman", Times, serif, sans-serif;
+  line-height: 23px;
+  font-size: 1rem;
+  font-weight: 300;
+}
+.foot-sec1-anchors {
+  display: flex;
+  gap: 20px;
+}
+
+.foot-sec1-anchors > a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  font-weight: 300;
+  font-family: apercu, "Times New Roman", Times, serif, sans-serif;
+}
+.foot-sec2 {
+  padding: 1%;
+  width: 20%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.foot-sec2 > h4 {
+  color: white;
+  font-size: 1.2rem;
+}
+
+.foot-sec2 > a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+  margin-bottom: 3%;
+}
+.foot-sec3 {
+  padding: 1%;
+  width: 35%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.foot-sec3 > h4 {
+  color: white;
+  font-size: 1.2rem;
+}
+
+.foot-sec3 > a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+}
+
+.foot-sec3 > p {
+  font-size: 1rem;
+}
+.foot-sec4 {
+  padding: 1%;
+  width: 20%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.foot-sec4 > h4 {
+  color: white;
+  font-size: 1.2rem;
+}
+.foot-sec4 > .social-anchors {
+  width: 100%;
+  color: white;
+  display: flex;
+  gap: 10px;
+  height: fit-content;
+  padding: 1%;
+}
+.foot-sec4 > .social-anchors > a {
+  text-decoration: none;
+  background-color: white;
+  color: black;
+  width: 40px;
+  height: 40px;
+  font-size: 1.3rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.foot-sec4 > a {
+  margin-top: 2%;
+}
+.foot-end {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: fit-content;
+  padding: 1%;
+}
+
+.foot-end-head {
+  width: 68%;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: apercu;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
